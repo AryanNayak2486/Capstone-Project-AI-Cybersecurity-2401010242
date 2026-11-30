@@ -1,0 +1,6 @@
+Scenario,rule,tree,nn,risk,review,action,reasons
+1. Normal message + normal login,Safe,Normal,Suspicious,Low,Yes,No action; keep monitoring,"top model features: login_hour, new_device"
+2. Urgent verification message,Phishing,Normal,Normal,Low,No,No action; keep monitoring,"keywords matched: verify, password, suspended, urgent; top model features: login_hour, new_device"
+"3. Repeated failed logins, new device",Safe,Suspicious,Suspicious,Medium,No,Ask the user to re-verify identity,"failed logins = 7.0 (threshold 4); login from a new device; unusual login hour 2.0; top model features: login_hour, new_device"
+4. Large download at night,Safe,Normal,Suspicious,Low,Yes,No action; keep monitoring,"unusual login hour 3.0; download 450.0 MB (threshold 300); top model features: login_hour, new_device"
+5. Conflicting / borderline case,Phishing,Suspicious,Suspicious,High,Yes,Block login and notify the security team,"keywords matched: prize, claim; login from a new device; unusual login hour 23.0; download 310.0 MB (threshold 300); top model features: login_hour, new_device"
