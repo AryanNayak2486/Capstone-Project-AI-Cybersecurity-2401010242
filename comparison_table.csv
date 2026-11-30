@@ -1,0 +1,4 @@
+Model,Test accuracy,Input data
+Rule-based (messages),0.833,messages.csv
+Decision Tree (logins),0.733,logins.csv
+Neural Network (logins),0.817,logins.csv
