@@ -1,0 +1,13 @@
+text,label,clean_text,rule_category
+"Your account will be suspended, verify your password now",Threat,"Your account will be suspended, verify your password now",Phishing
+Urgent: confirm your bank login at this link immediately,Threat,Urgent: confirm your bank login at this link immediately,Phishing
+"Click here to claim your prize, enter your OTP",Threat,"Click here to claim your prize, enter your OTP",Phishing
+Your files are encrypted. Pay bitcoin to recover them,Threat,Your files are encrypted. Pay bitcoin to recover them,Ransomware
+"Malware detected on your device, download this fix",Threat,"Malware detected on your device, download this fix",Malware
+Ransomware alert: send payment within 24 hours,Threat,Ransomware alert: send payment within 24 hours,Ransomware
+Team meeting moved to 3pm tomorrow,Safe,Team meeting moved to 3pm tomorrow,Safe
+Please find the attached project report,Safe,Please find the attached project report,Safe
+Lunch in the canteen at 1pm?,Safe,Lunch in the canteen at 1pm?,Safe
+Your assignment marks are now published on the portal,Safe,Your assignment marks are now published on the portal,Safe
+Contact admin@example.com about ACC1042 from 10.0.0.5,Threat,Contact [EMAIL] about [ACCOUNT] from [IP],Safe
+Verify your email to keep your mailbox active,Safe,Verify your email to keep your mailbox active,Phishing
